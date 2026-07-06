@@ -120,19 +120,11 @@ I’m interested in internships and entry-level opportunities where I can apply 
 
 ---
 
-## GitHub Stats
-
-![Josephine's GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME\&show_icons=true\&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME\&layout=compact\&hide_border=true)
-
----
 
 ## Connect With Me
 
-* LinkedIn: [Add your LinkedIn here]
-* Email: [Add your email here]
-* Portfolio: [Add your portfolio or personal website here]
+* LinkedIn: josephinellee
+* Email: jllee@wm.edu
 
 ---
 
