@@ -83,6 +83,7 @@ Designed and queried a relational database for hardware store transactions, prod
 ### Data Visualization Dashboards
 
 Created visualizations and dashboards using Tableau to explore trends in concert ticket prices.
+https://josephine-debug.github.io/Drivers-of-Concert-Prices/
 
 **Key skills used:** Tableau, CSS. HTML
 **Highlights:**
