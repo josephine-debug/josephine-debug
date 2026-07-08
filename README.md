@@ -82,9 +82,9 @@ Designed and queried a relational database for hardware store transactions, prod
 
 ### Data Visualization Dashboards
 
-Created visualizations and dashboards using Tableau and Python to explore trends in education, rankings, public health, and consumer data.
+Created visualizations and dashboards using Tableau to explore trends in concert ticket prices.
 
-**Key skills used:** Tableau, Python, Matplotlib, Folium, data storytelling
+**Key skills used:** Tableau, CSS. HTML
 **Highlights:**
 
 * Built interactive Tableau dashboards
